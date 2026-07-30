@@ -4,6 +4,7 @@ import img3 from "../assets/ai_website.png";
 import img4 from "../assets/allavia_dashboard.png";
 import img5 from "../assets/ecommerce.png";
 import img6 from "../assets/inteo.png";
+import img7 from "../assets/miami.png";
 
 export const projects = [
   {
@@ -47,5 +48,12 @@ export const projects = [
     title: "INTEO Website",
     skills: "React, Tailwind, Vercel",
     url: "https://website-inteo-3egs-amber.vercel.app/",
+  },
+  {
+    id: 7,
+    img: img7,
+    title: "INTEO Website",
+    skills: "React, Tailwind, Vercel",
+    url: "https://miami-landing-theta.vercel.app/",
   },
 ];
