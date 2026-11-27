@@ -15,12 +15,12 @@ export const socialLinks = [
     id: 3,
     link: "Telegram",
     url: "https://t.me/AzimBR0",
-    img: "telegram.svg",
+    img: "/telegram.svg",
   },
   {
     id: 4,
     link: "Google",
-    url: "mailto:your-email@example.com",
-    img: "google.svg",
+    url: "mailto:azimutkirovich80@gmail.com",
+    img: "/google.svg",
   },
 ];

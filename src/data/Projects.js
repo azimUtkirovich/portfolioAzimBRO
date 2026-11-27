@@ -10,7 +10,7 @@ export const projects = [
   {
     id: 1,
     img: img1,
-    title: 'Landing Page',
+    title: "Landing Page",
     skills: "Responsive Design, BEM Methodology, CSS Flexbox",
     url: "https://azimutkirovich.github.io/petspa-landing/",
   },
@@ -33,7 +33,7 @@ export const projects = [
     img: img4,
     title: "Dashboard (NDA)",
     skills: "React, Tailwind, Vercel",
-    url: "Under NDA",
+    url: "https://dashboard-all-avia.vercel.app/",
   },
   {
     id: 5,
